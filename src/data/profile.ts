@@ -9,7 +9,7 @@ export const profile = {
     { group: '設計', items: ['Photoshop', 'Illustrator', 'Canva', 'Procreate'] },
     { group: '影音與動態', items: ['After Effects', 'CapCut / 剪映'] },
     { group: '3D', items: ['Blender', '3ds Max'] },
-    { group: 'AI', items: ['ChatGPT', 'Midjourney', 'AI 圖像 / 影片 / 文案'] },
+    { group: 'AI', items: ['ChatGPT', 'Claude', 'Gemini', 'AI 圖像 / 影片 / 文案'] },
   ],
   education: [
     { school: '國立台灣師範大學 設計系 平面設計組', note: '大四休學中｜因家庭因素須自行負擔生活開銷，目前休學工作，並計畫日後返校完成學業。' },
